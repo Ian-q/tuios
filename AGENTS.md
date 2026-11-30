@@ -171,7 +171,7 @@ does not apply under `-race`.
 
 The binary-size job builds tuios as the release does (`CGO_ENABLED=0`,
 `-trimpath`, `-ldflags "-s -w"`) for linux/amd64, darwin/arm64 and
-windows/amd64. It fails when one is over the 50 MB ceiling in
+windows/amd64. It fails when one is over the 60 MB ceiling in
 `scripts/binary-size.sh`, and it comments the size change against main on the pull request. `just size` runs
 the same check. State the size cost of a change in the pull request body.
 The room under the ceiling is not a budget to spend: each pull request still
